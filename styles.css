@@ -1,0 +1,51 @@
+@font-face {
+    font-family: norse-bold;
+    src: url(assets/Norse-Bold.otf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#aside {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+    width: 40vh;
+    height: 100vh;
+
+    background-image: url(assets/gilley-aguilar-3rCbFmE8pHI-unsplash.jpg);
+    background-color: rgb(47, 116, 196);
+    background-size: cover;
+
+    color: white;
+    text-align: center;
+}
+
+#logo-text {
+    margin-top: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: norse-bold, serif;
+    font-size: 4rem;
+    padding: 0.2rem;
+    background-color: rgba(0, 0, 0, 0.40);
+}
+
+#logo {
+    height: 1.5em;
+}
+
+#photo-credit {
+    font-family: sans-serif;
+    padding: 0.5rem;
+    background-color: rgba(0, 0, 0, 0.40); 
+}
+
+a {
+    color: unset;
+}
